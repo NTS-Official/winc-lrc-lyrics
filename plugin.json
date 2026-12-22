@@ -1,0 +1,30 @@
+{
+  "$schema": "https://winc.si/schema/plugin.schema.json",
+  "manifestVersion": 1,
+  "type": "declarative",
+  "id": "noturing_steve.lrc-lyrics",
+  "name": "%plugin.name%",
+  "version": "1.0.0",
+  "winc": ">=0.3.1030",
+  "license": "MIT",
+  "description": "%plugin.description%",
+  "contributes": {
+    "languages": [
+      {
+        "id": "lrc",
+        "name": "LRC",
+        "extensions": ["lrc"],
+        "grammar": "languages/lrc.syntax",
+        "editor": {
+          "wordWrap": true
+        }
+      }
+    ],
+    "snippets": [
+      {
+        "language": "lrc",
+        "path": "snippets/lrc.json"
+      }
+    ]
+  }
+}

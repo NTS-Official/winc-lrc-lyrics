@@ -1,0 +1,28 @@
+{
+  "LRC Metadata": {
+    "prefix": ["lrc-header", "lrcmeta"],
+    "body": [
+      "[ti:${1:Title}]",
+      "[ar:${2:Artist}]",
+      "[al:${3:Album}]",
+      "[by:${4:Creator}]",
+      "[offset:${5:0}]",
+      "$0"
+    ],
+    "description": "LRC metadata header"
+  },
+  "Timed Lyric Line": {
+    "prefix": ["lrc-line", "lrc"],
+    "body": [
+      "[${1:00}:${2:00}.${3:00}] $0"
+    ],
+    "description": "Timestamped lyric line"
+  },
+  "Word Timestamp": {
+    "prefix": ["lrc-word", "lrcw"],
+    "body": [
+      "<${1:00}:${2:00}.${3:00}>$0"
+    ],
+    "description": "Enhanced LRC inline word timestamp"
+  }
+}

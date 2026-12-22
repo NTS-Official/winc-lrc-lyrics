@@ -1,0 +1,12 @@
+language lrc
+name LRC
+extensions lrc
+
+mode code
+  /\[[0-9]{1,3}:[0-9]{1,2}(?:[.:][0-9]{1,3})?\]/   number
+  /<[0-9]{1,3}:[0-9]{1,2}(?:[.:][0-9]{1,3})?>/   attribute
+  /\[[A-Za-z#][A-Za-z0-9_-]*:/   property push tag
+
+mode tag kind string eol-pop
+  /\]/   property pop
+  /[^\]]+/   string

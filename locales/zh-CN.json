@@ -1,0 +1,4 @@
+{
+  "plugin.name": "LRC 歌词",
+  "plugin.description": "为 .lrc 歌词文件提供语法高亮和代码片段。"
+}

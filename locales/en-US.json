@@ -1,0 +1,4 @@
+{
+  "plugin.name": "LRC Lyrics",
+  "plugin.description": "Syntax highlighting and snippets for LRC lyric files (.lrc)."
+}
