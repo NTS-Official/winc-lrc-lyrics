@@ -1,4 +1,12 @@
 {
   "plugin.name": "LRC Lyrics",
-  "plugin.description": "Syntax highlighting and snippets for LRC lyric files (.lrc)."
+  "plugin.description": "Syntax highlighting, hover tips and snippets for LRC lyric files (.lrc).",
+
+  "requires.node": "Node.js is needed for LRC hover tips. Install it from nodejs.org, then reload the plugin.",
+
+  "setting.hoverLocale.title": "Hover language",
+  "setting.hoverLocale.description": "Language of the descriptions shown when hovering LRC metadata tags.",
+  "setting.hoverLocale.auto": "Auto (system language)",
+  "setting.hoverLocale.zh-CN": "简体中文",
+  "setting.hoverLocale.en-US": "English"
 }

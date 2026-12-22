@@ -1,4 +1,12 @@
 {
   "plugin.name": "LRC 歌词",
-  "plugin.description": "为 .lrc 歌词文件提供语法高亮和代码片段。"
+  "plugin.description": "为 .lrc 歌词文件提供语法高亮、悬停提示和代码片段。",
+
+  "requires.node": "LRC 标签悬停提示需要 Node.js。请从 nodejs.org 安装后重新加载插件。",
+
+  "setting.hoverLocale.title": "悬停提示语言",
+  "setting.hoverLocale.description": "悬停查看 LRC 元数据标签时，说明文字使用的语言。",
+  "setting.hoverLocale.auto": "自动（跟随系统语言）",
+  "setting.hoverLocale.zh-CN": "简体中文",
+  "setting.hoverLocale.en-US": "English"
 }
